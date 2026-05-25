@@ -1,0 +1,3 @@
+Platform  Firebase App Id
+web       1:889522057686:web:67be4986c4c94698c0f477
+android   1:889522057686:android:02c1d39725d9c33dc0f477
